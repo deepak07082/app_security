@@ -9,9 +9,6 @@ App security for Android and iOS.
   s.license          = { :file => '../LICENSE' }
   s.author           = 'Deepak'
   s.source           = { :path => '.' }
-  # Dreamlive patch: 2.0.0 moved the sources into the Swift Package layout but this podspec still
-  # pointed at Classes/, so CocoaPods (Swift Package Manager off) built an empty pod and the app
-  # failed with "Module 'app_security' not found".
   s.source_files     = 'app_security/Sources/app_security/**/*.swift'
   s.resource_bundles = { 'app_security_privacy' => ['Resources/PrivacyInfo.xcprivacy'] }
   s.dependency       'Flutter'
